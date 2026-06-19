@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI 消費者驗證"
+  short_description: "先用 AI 消費者找出產品方案盲點、拒買理由與下一步"
+  default_prompt: "Use $ai-consumer-validation to pressure-test this product plan with AI consumer reactions before real customer validation."
