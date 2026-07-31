@@ -39,4 +39,10 @@ MIT License，歡迎自由使用、修改、分享。
 
 ---
 
-作者：江昱德（江江教練）｜隱性知識提煉師、AI 應用規劃師
+## 維護者
+
+江昱德（Jiang Yude）<br>
+隱性知識提煉師<br>
+AI 知識架構師
+
+[知識官網](https://jiangyude.com/) · [Threads](https://www.threads.com/@jiang_yude_coach)
